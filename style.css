@@ -1,0 +1,116 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+#wrapper {
+    width: 1000px;
+    margin: auto;
+    background: white;
+}
+
+#header {
+    background: #ff6b6b;
+    padding: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#header img {
+    width: 100px;
+}
+
+#menu-utama {
+    list-style: none;
+    padding: 0;
+}
+
+#menu-utama li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+#menu-utama a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+input[type=text] {
+    padding: 5px;
+    width: 200px;
+}
+
+#daftar-artikel {
+    width: 650px;
+    float: left;
+    padding: 10px;
+}
+
+.artikel {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.artikel:hover {
+    transform: scale(1.02);
+}
+
+.artikel img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.artikel h1 {
+    color: #333;
+}
+
+.artikel a {
+    background: #ff6b6b;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.artikel a:hover {
+    background: #e05555;
+}
+
+#sidebar {
+    width: 300px;
+    float: right;
+    padding: 10px;
+    background: #fafafa;
+}
+
+#sidebar ul {
+    padding: 0;
+}
+
+#sidebar li {
+    list-style: none;
+    margin-bottom: 5px;
+}
+
+#sidebar a {
+    text-decoration: none;
+    color: #ff9dd4;
+}
+
+#footer {
+    clear: both;
+    background: #f89999;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
